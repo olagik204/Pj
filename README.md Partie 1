@@ -1,0 +1,119 @@
+*Le JavaScript (JS) est un langage de programmation utilisé pour rendre les pages web dynamiques et interactives.
+Il permet :
+
+de manipuler le contenu HTML et CSS (DOM),
+
+de réagir aux actions de l’utilisateur (clics, saisies, etc.),
+
+d’envoyer ou recevoir des données depuis un serveur (AJAX),
+
+et de créer des applications web complètes (Front-End et même Back-End avec Node.js).
+
+Par exemple: <button onclick="alert('Bonjour !')">Cliquez-moi</button>
+
+*Les media queries permettent d’adapter le design d’un site web selon la taille de l’écran (ordinateur, tablette, mobile).
+Par exemple:
+body {
+  background-color: lightblue;
+}
+
+@media (max-width: 300px) {
+  body {
+    background-color: lightcoral;
+  }
+}
+
+*Pour crée une grille de mise en page en utilisant CSS ?
+
+On utilise la propriété display: grid pour structurer la page sous forme de grille.
+Exemple: .container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr; /* 3 colonnes */
+  gap: 10px;
+}
+.item {
+  background-color: lightgray;
+  padding: 20px;
+}
+
+*Les pseudo-classes s’appliquent à un élément dans un état particulier (par ex. survol, focus, premier enfant…).
+Exemple: button:hover {
+  background-color: gray;
+  color: white;
+}
+
+*L'HTML (HyperText Markup Language) est le langage de base du web.
+Il sert à structurer le contenu d’une page : titres, paragraphes, images, liens, listes, etc.
+
+*Les principales balise html et leurs fonctions:
+
+Balise	Fonction
+<html>	Conteneur global du document
+<head>	Contient les métadonnées (titre, liens CSS, etc.)
+<title>	Titre de l’onglet du navigateur
+<body>	Contient le contenu visible de la page
+<h1> à <h6>	Titres de différents niveaux
+<p>	Paragraphe
+<a>	Lien hypertexte
+<img>	Image
+<div>	Division (conteneur)
+<span>	Élément en ligne
+
+*Pour insérer une image dans une page HTML on procède comme ceci:<img src="photo.jpg" alt="Description de la photo" width="300">
+
+*Pour crée un lien hypertexte: <a href="https://www.openai.com" target="_blank">Visiter OpenAI</a>
+
+*Le modèle de boîte décrit comment chaque élément HTML est affiché :
+il comprend :
+
+margin → marge extérieure,
+
+border → bordure,
+
+padding → marge intérieure,
+
+content → contenu réel.
+
+
+*  La d) n'existe pas
+
+*Pour centé un élémént en css :.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+*Le responsive design consiste à adapter automatiquement l’affichage d’un site web à tous les types d’écrans (mobile, tablette, PC).
+ Objectif : améliorer l’expérience utilisateur, éviter le zoom manuel et s’adapter à tous les appareils.
+
+
+ *La Différence entre les éléments inline et block
+Type	Description	Exemple
+Block	Prend toute la largeur disponible et commence sur une nouvelle ligne.	<div>, <p>, <h1>
+Inline	Ne prend que la largeur du contenu et reste sur la même ligne.	<span>, <a>, <img>
+
+
+* Le float permet de placer des éléments côte à côte, souvent utilisé avant Flexbox ou Grid.
+  Exemple: img {
+  float: left;
+  margin-right: 10px;
+}
+html
+Copier le code
+
+
+*le modèle de boîte CSS, est le principe fondamental du rendu des éléments HTML, défini par :
+
+content
+
+padding
+
+border
+
+margin
+
+Il détermine la taille et la position visuelle d’un élément sur la page.
+
+ 
